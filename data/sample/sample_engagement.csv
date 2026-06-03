@@ -1,0 +1,6 @@
+source,member_name,email,event_type,skill_area,outreach_interest,attendance_status,follow_up_needed,ministry_business_category,location_community_served,donation_amount,notes
+event_rsvp,Jason Byhring,jason@example.com,Builder Night,Python,AI/Data Engineering,attended,false,Technology Ministry,Naperville,,Jason attended Builder Night and discussed building an ETL dashboard for Mission Labs.
+donation_form,Anna Smith,anna@example.com,Support Form,Marketing,Community Outreach,,true,Donor Relations,Aurora,75,Anna donated and asked for more information about upcoming outreach events.
+qr_scan,Michael Jones,michael@example.com,QR Code Scan,Web Development,Church Partnerships,rsvp,true,Local Outreach,Wheaton,,Michael scanned the event QR code and may need follow-up.
+newsletter,Grace Lee,grace@example.com,Newsletter Click,Design,Volunteer Opportunities,clicked,false,Creative Ministry,Chicago,,Grace clicked the newsletter link about volunteer opportunities.
+meeting_note,David Brown,david@example.com,Planning Meeting,Operations,Member Onboarding,attended,true,Business Community,Naperville,,David suggested creating a weekly insight digest for members.

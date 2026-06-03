@@ -1,0 +1,17 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: mission_labs_analytics_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: missionlabs
+      POSTGRES_PASSWORD: missionlabs
+      POSTGRES_DB: mission_labs_analytics
+    ports:
+      - "5432:5432"
+    volumes:
+      - mission_labs_pgdata:/var/lib/postgresql/data
+      - ./infra/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+volumes:
+  mission_labs_pgdata:
